@@ -88,7 +88,7 @@ import matplotlib.pyplot as plt
 
 ```python
 # Step 1: Load the image
-image = cv2.imread('ASHFAK.png')  # Load the image from file
+image = cv2.imread('jasith.jpeg')  # Load the image from file
 ```
 
 ```python
