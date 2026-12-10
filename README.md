@@ -75,10 +75,10 @@ Read the input image in color mode.
 ##  Program
 
 ### Developed By:
-**Name:** ASHFAK N  
+**Name:** MOHAMMED JASITH J
 
 ### Register No:
-212225230022
+212225230180
 
 ```python
 import cv2
